@@ -1,0 +1,12 @@
+# 15-09-2023
+
+Wij moesten als tweedejaars een dag kiezen waarbij we de eerstejaars gingen helpen. Ik koos voor vrijdag ochtend omdat ik de maandag en woensdag ochtenden moest werken. Ik zat in een team van 3 tweedejaars studenten en hebben toen een klas geholpen met een code review. Ook heb ik tips gegeven over hoe ze beter hun code konden structureren en dat alleen overal divjes gebruiken niet zo netjes was. Ook heb ik naar hun schetsen gekeken en een paar tips over gegeven hoe ze lijnen bijvoorbeeld beter konden tekenen en dat een breakdown schets ook handig was in het maken van hun website.
+
+
+Verder heb ik aan hun gevraagd of ze nog ergens anders hulp nodig bij hadden, daarvoor was ik heel de ochtend beschikbaar.
+
+Hier kan je een paar issues zien die ik heb ingeschoten:
+
+https://github.com/Daan645/your-tribe-profile-card-2/issues
+
+https://github.com/pommelienn/your-tribe-profile-card/issues
