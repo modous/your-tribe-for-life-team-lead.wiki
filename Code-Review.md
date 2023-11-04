@@ -10,3 +10,13 @@ Hier kan je een paar issues zien die ik heb ingeschoten:
 https://github.com/Daan645/your-tribe-profile-card-2/issues
 
 https://github.com/pommelienn/your-tribe-profile-card/issues
+
+# 22-09-2023
+
+Vandaag hebben wij de retrospect van de eerstejaars bijgewoond. Hier hebben wij gekeken naar elke squad page die door de eerstejaars zijn gemaakt. Buiten het stemmen op de mooiste squadpage, hebben wij verder niet zoveel gedaan.
+
+# 29-09-2023
+
+Vandaag heb ik weer een code review gedaan en weer wat issues ingeschoten.
+
+https://github.com/OniWithTheHoodie/your-tribe-profile-card/issues
