@@ -17,6 +17,8 @@ Vandaag hebben wij de retrospect van de eerstejaars bijgewoond. Hier hebben wij 
 
 # 29-09-2023
 
+<img width="343" alt="image" src="https://github.com/modous/your-tribe-for-life-team-lead/assets/34092733/c6838cd9-8cf7-4147-b9a2-4a82b86196a0">
+
 Vandaag heb ik weer een code review gedaan en weer wat issues ingeschoten.
 
 https://github.com/OniWithTheHoodie/your-tribe-profile-card/issues
