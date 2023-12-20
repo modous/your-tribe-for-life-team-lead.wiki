@@ -22,3 +22,11 @@ Vandaag hebben wij de retrospect van de eerstejaars bijgewoond. Hier hebben wij 
 Vandaag heb ik weer een code review gedaan en weer wat issues ingeschoten.
 
 https://github.com/OniWithTheHoodie/your-tribe-profile-card/issues
+
+# 18-12-2023
+
+Ik heb Daan geholpen met zijn project door een user test te doen op zijn website en issues ingeschoten:
+
+<img width="652" alt="image" src="https://github.com/modous/your-tribe-for-life-team-lead/assets/34092733/afc0bce8-6569-49b2-95c4-2a9699a787d1">
+
+Ook had ik een andere student geholpen met de mouse over element
