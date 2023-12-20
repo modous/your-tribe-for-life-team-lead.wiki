@@ -23,6 +23,11 @@ Vandaag heb ik weer een code review gedaan en weer wat issues ingeschoten.
 
 https://github.com/OniWithTheHoodie/your-tribe-profile-card/issues
 
+
+# 11-12-2023
+
+Ik ben bij een eerstejaars groep gaan zitten(jasper) omdat het best stroef bij hun ging hoorde ik van Koop. Ik heb toen met hun de aandacht erbij gehouden en met hun de volgende stappen doorlopen die zij moesten gaan uitvoeren om het project weer op gang te zetten.
+
 # 18-12-2023
 
 Ik heb Daan geholpen met zijn project door een user test te doen op zijn website en issues ingeschoten:
