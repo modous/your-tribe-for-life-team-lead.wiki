@@ -26,7 +26,7 @@ https://github.com/OniWithTheHoodie/your-tribe-profile-card/issues
 
 # 11-12-2023
 
-Ik ben bij een eerstejaars groep gaan zitten(jasper) omdat het best stroef bij hun ging hoorde ik van Koop. Ik heb toen met hun de aandacht erbij gehouden en met hun de volgende stappen doorlopen die zij moesten gaan uitvoeren om het project weer op gang te zetten.
+Ik ben bij een eerstejaars groep gaan zitten(Funda) omdat het best stroef bij hun ging hoorde ik van Koop. Ik heb toen met hun de aandacht erbij gehouden en met hun de volgende stappen doorlopen die zij moesten gaan uitvoeren om het project weer op gang te zetten.
 
 # 18-12-2023
 
